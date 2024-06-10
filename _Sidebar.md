@@ -1,1 +1,0 @@
-Custom Sidebar for the TRA
