@@ -101,7 +101,16 @@ The objectives of capturing compliance goals and constraints are to:
 
 Table 4 provides a sample of the compliance standards and requirements areas that should be considered as part of the future system architecture development described in Section 2.
 
+
+
 ## Design and Implementation Constraints
+
+The objectives of capturing design and implementation constraints are to:
+* Ensure the future state MMIS solution, and intermediate transition states of the MMIS solution, can integrate with existing IDHW and partner systems
+* Ensure continued operation of MMIS solution during intermediate transition states to the future MMIS solution architecture
+
+The following design and implementation constraints should be considered as part of the future state architecture development described in Section 2:
+* Contract timeframes: Throughout the project, it will be critical for the joint project teams (PMO, IDHW, SI, and module vendors) to be aware of the contract timeframes for the legacy components and implications of that to implementation timing of each module
 
 ## Capacity and Performance Requirements
 
