@@ -61,11 +61,45 @@ The objectives of capturing Information Architecture are to:
 
 ## Technical Architecture
 
+Technical Architecture representations of the modules will clearly diagram the technology components and layout of each MMIS module, as well as any integration technologies or tools determined necessary to facilitate the secure exchange of information between modules.
+
+The objectives of capturing Technical Architecture are to:
+* Develop the future state MMIS technical architecture, capturing technology components including hosting, infrastructure, and security components
+* Identify and document gaps between prospective MMIS module capabilities and the needed application and information capabilities
+
+The Technical Architecture representations should capture the following areas across all MMIS modules:
+* Technology View: Hosting and infrastructure specifications within modules and between modules
+   * Hosting platform(s)
+   * Network interconnections and tunnels
+   * Middleware, COTS, and GOTS products required for integration
+
+The Technical Maturation Vision and Roadmap deliverable will provide additional guidance on the technical architecture and strategy.
+
 ## Security Architecture
+
+Security Architecture representations of the security components of each MMIS module will be required for each module. These representations will provide context and clarify on the proposed security design for each module. As with Application and Information Architecture, some module-specific information may be considered vendor proprietary. IDHW, however, will have the right to view key details about a vendor’s technical and security architecture to evaluate and mitigate performance and security concerns. Examples include where and how module’s software is hosted, as well as necessary integration details such as mutually agreed upon secure interfaces or network tunnels used to exchange information between modules.
+
+The objectives of capturing Security Architecture are to:
+* Develop the future state MMIS security architecture, including hosting, infrastructure, and security components
+* Identify and document gaps between prospective MMIS module capabilities and the needed application and information capabilities 
+
+The Security Architecture representations should capture the following areas across all MMIS modules:
+* Security View: Location and data flow for security components, including encryption information
+   * Identity and Access Management components, such as authorization services and user directories
+   * Security Incident and Event Monitoring (SIEM) services
+   * Log collection and monitoring
 
 # Architecture Goals and Constraints
 
+This section describes the high-level goals and constraints which have significant impact on the MMIS future state architecture. These areas are key inputs to the implementation of modernized MMIS modules and supporting tools and should be considered and accommodated as part of MMIS modernization to ensure successful implementation and integration of modules.
+
 ## Compliance Goals and Constraints
+
+The objectives of capturing compliance goals and constraints are to:
+* Ensure the future state MMIS solution is always in compliance with current, relevant IDHW, State, and Federal policies
+* Ensure security and privacy requirements are continually met across all modules, as well as necessary performance measures, audit requirements, and internal controls
+
+Table 4 provides a sample of the compliance standards and requirements areas that should be considered as part of the future system architecture development described in Section 2.
 
 ## Design and Implementation Constraints
 
