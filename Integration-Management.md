@@ -77,7 +77,6 @@ interconnected via exposed APIs through a central ESB.
 The MMIS, as an entity, performs many business processes, involving multiple and varied integration 
 activities both internal and external to the Medicaid agency. The system owners will be the most 
 knowledgeable about the business uses and needs for their modules. It will be important for the SI 
-
 Advisory vendor to work closely with each system owner as they collaborate with vendors on module 
 integration solutions. Table 2 identifies the IDHW section or business unit that is responsible for each 
 current module, while Table 3 identifies the future modules and owners. As the procurements move 
@@ -120,6 +119,7 @@ in resource commitments across module cutover timeframes, and operational module
 interoperability.
 
 #### Vendor Onboarding Planning
+
 As individual MMIS module implementations commence, new vendors and/or module contractors will 
 require specific onboarding, which will require that their communications needs be analyzed and 
 documented. The SI vendor is expected to drive the onboarding process in collaboration with the MMIS
@@ -136,7 +136,7 @@ to orient vendors to MMIS integration technical standards and methodologies as d
 Module Integration Standards and Methodology. Specific activities may include the following identified in 
 Table 4.
 
-Vendor Communications Planning
+**Vendor Communications Planning**
 
 The MMIS Communication Management Plan (CMP) will be the guiding document for establishing clear, 
 concise, timely and accurate communication processes and procedures for all MMIS modernization 
@@ -152,6 +152,8 @@ and mitigate the inherent risks associated with large scale MMIS modular impleme
 include:
 
 Table 5
+
+# Module Integration Standards and Methodology
 
 ## Medicaid Statutes and Regulatory Standards – Health Information and Exchange
 
@@ -187,7 +189,7 @@ HHS has adopted four types of standards to make electronic communications more e
 * Unique identifiers: For providers and employers 
 * Operating rules: Business rules supporting the standard transactions
 
-Transactions
+**Transactions**
 
 Under HIPAA, HHS adopted certain standard transactions for the electronic exchange of health care data. 
 Covered entities who conduct any of these transactions electronically must use an adopted standard from 
@@ -198,7 +200,7 @@ transport of the core set of HIPAA transactions including claims and encounters 
 (270), claim status (276), enrollments (834), authorizations (278), premiums (820), and payments (835), 
 as well as corresponding HIPAA standard responses including TA1, 999, 271, 277, 277CA, 820, and 834.
 
-Code Sets
+**Code Sets**
 
 Under HIPAA, HHS adopted specific code sets for diagnoses and procedures used in all transactions. Code 
 sets outlined in HIPAA regulations include:
@@ -208,7 +210,7 @@ sets outlined in HIPAA regulations include:
 * Code on Dental Procedures and Nomenclature (CDT)
 * National Drug Codes (NDC)
 
-Unique Identifiers
+**Unique Identifiers**
 
 HIPAA establishes and requires unique identifiers for:
 * Employer Identification Number (EIN) is issued by the Internal Revenue Service and is used to 
@@ -217,7 +219,7 @@ identify employers in electronic transactions.
 providers.
 NPIs and EINs must be used on all HIPAA transactions.
 
-Operating Rules
+**Operating Rules**
 
 Under ACA, operating rules are defined as “the necessary business rules and guidelines for the electronic 
 exchange of information that are not defined by a standard or its implementation specifications.”
@@ -256,6 +258,7 @@ modules to detail the:
 * Parties served by the process, including whether they are internal or external
 * Data type and sensitivity level included in the process
 * Data delivery method
+
 For the purposes of the first iteration of the InMP, this section also provides some high-level context on 
 the current business process flows, modules involved, and data used.
 IDHW’s current MMIS is comprised of multiple modules. These modules operate as a cohesive MMIS
