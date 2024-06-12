@@ -164,8 +164,38 @@ The following integration standards and practices should be considered during th
 
 ## Modular Development Minimum Standards
 
+The objectives of capturing development minimum standards for the modules are to:
+* Ensure development processes promote stable, high-performing code with low defect rates and in compliance with security safeguards
+* Promote a preference for approaches that result in:
+   * Efficient, effective development
+   * Minimization of custom development
+
+The following development areas should be considered during the planning and procurement of modernized MMIS modules and tools, and documented as part of the future state architecture development described in Section 2:
+* Documented and State-approved quality development standards
+   * IDHW’s technology division, ITSD, has published standards for Java development (ITSD to provide the SharePoint location), many of which are applicable to wider use and speak to some of the topics noted in this section. It will be required of vendors to align as much as possible with these and any other state standards that may be published in the lifetime of the project. This section will need to be updated in future iterations with those standards.
+* Developer training and assessment processes
+   * Module vendors must provide an overview of their development training and certification procedures to allow IDHW to assess whether the procedures are sufficiently comprehensive and technically adequate
+* Code repository platforms
+   * Module vendors will also be required to provide an overview of their configuration management processes, allowing IDHW to assess whether the procedures are sufficiently complete and technically adequate
+   * The vendor’s approach must comply with the Configuration Management Plan, which will provide more comprehensive information on this topic
+* Code quality processes and tools
+   * A code quality inspection tool is recommended (e.g., SonarQube, Crucible)
+   * Processes/procedures that support code quality, such as peer reviews (or similar) and robust code testing protocols, will be required
+   * The ITMP will provide additional context and detail regarding required test approaches for integration-related testing
+      * The ITMP will also include an outline of expectations for the required module vendor test plans, such as:
+
 ## User Experience and User Interface Standards
 
+The objectives of setting user experience and user interface standards are:
+* To ensure a logical and consistent user experience across the MMIS system
+* To ensure that the system usability accommodates all users
+* To ensure that the system works across multiple platforms and conditions (mobile, PC, etc.).
 
+It is likely that each of the modules for the new MMIS will be pre-existing systems with their own “look and feel.” Given that, there may be limited opportunity to create a fully common standard view across the entire MMIS. However, there are some user experience/interface standards that must be met by all modules (e.g., Section 508 of the Rehabilitation Act). Additionally, wherever possible, the new modules will need to align with the IDHW Style Guide and other relevant standards.
+
+User experience/interface standards that should inform module design efforts include:
+* Compliance with section 508 of the Rehabilitation Act/Web Content Accessibility Guidelines (WCAG) 2.0 AA (latest version)
+* Adherence to industry standard technologies as set forth in the World Wide Web Consortium (W3C) and are based on the W3C level 2 accessibility guidelines
+* IDHW Style Guide(https://idhw.sharepoint.com/sites/Medicaid-EPP/Shared%20Documents/Templates/IDHW-StyleGuide.docx?d=wadbcd29e33a34fcf86f111f7edee4d5c)
 
 
