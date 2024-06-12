@@ -196,6 +196,6 @@ It is likely that each of the modules for the new MMIS will be pre-existing syst
 User experience/interface standards that should inform module design efforts include:
 * Compliance with section 508 of the Rehabilitation Act/Web Content Accessibility Guidelines (WCAG) 2.0 AA (latest version)
 * Adherence to industry standard technologies as set forth in the World Wide Web Consortium (W3C) and are based on the W3C level 2 accessibility guidelines
-* IDHW Style Guide(https://idhw.sharepoint.com/sites/Medicaid-EPP/Shared%20Documents/Templates/IDHW-StyleGuide.docx?d=wadbcd29e33a34fcf86f111f7edee4d5c)
+* [IDHW Style Guide](https://idhw.sharepoint.com/sites/Medicaid-EPP/Shared%20Documents/Templates/IDHW-StyleGuide.docx?d=wadbcd29e33a34fcf86f111f7edee4d5c)
 
 
