@@ -2,6 +2,6 @@ The Technical Reference Architecture applies to the MMIS Modernization.  Begin b
 
 The TRA can be navigate from three different viewpoints. Details of the TRA are available through any viewpoints.
 
-* Architecture Framework
+* [Architecture Framework](Architecture-Framework)
 * Architecture Domains
 * SI Hub Architecture
