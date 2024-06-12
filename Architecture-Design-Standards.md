@@ -114,9 +114,53 @@ The following design and implementation constraints should be considered as part
 
 ## Capacity and Performance Requirements
 
+The objectives of capturing capacity and performance requirements are to:
+* Ensure the future state MMIS solution can meet “non-functional” business requirements for the expected load of data and system users
+* Provide a starting point for the development of service level agreements for future state modules
+
+The following capacity and performance requirement areas should be considered as part of the future architecture development described in Section 2:
+* Scalability: Each module will need to be sufficiently able to scale such that it will meet performance requirements for the duration of the life of the module, including accounting for increased member or user loads, peak-user times, etc.
+* Availability: Each module will need to continually meet availability measures and standards for system uptime in relation to expected functionality
+* Extensibility: Modules should have the ability to extend their solution by adding new functionality or modifying existing functionality. Enhancing functionality is to be accomplished via configuration, while custom development is to be minimized. Aligned to this principle, module extensions should be incorporated and scheduled into major and minor releases for the underlying product and not be “one-offs” for the MMIS solution
+* Resiliency: Modules must have the ability to gracefully recover from system failures including malicious attacks, internal faults, or catastrophic events i.e., disaster recovery
+* Observability: Each module must log and report information about system performance, program execution, and interaction with other MMIS modules
+
 # Software Development Life Cycle Standards
 
+This section describes high-level guidelines and requirements for software development lifecycle (SDLC) standards used by MMIS Modernization vendors. IDHW recognizes that MMIS module vendors are positioned to work under their own development and operational methodologies. IDHW must ensure that minimum industry standard development and integration practices are accounted for in the vendors’ methodologies but without being unnecessarily prescriptive.
+
 ## Integration Standards and Practices
+
+The objectives of capturing integration standards and practices are to:
+* Ensure integrations between modules are well-documented and follow industry standards wherever possible
+* Ensure integration activities are well planned, coordinated, and tested to prevent unexpected impacts to MMIS business operations
+
+The following integration standards and practices should be considered during the planning and procurement of modernized MMIS modules and tools, and documented as part of the future state architecture development described in Section 2:
+* Use of interoperability industry standards wherever possible. There are several layers of consideration for this – the data layer, the transport layer, and the appropriate security protocols to be applied.
+   * Data content standards for consideration include:
+      * Fast Healthcare Interoperability Resources (FHIR)
+      * Health Level Seven (HL7 v2)
+      * Accredited Standards Committee X12 (ASC X12)
+      * National Council for Prescription Drug Programs (NCPDP)
+      * Consolidated Clinical Document Architecture (C-CDA)
+      * Digital Imaging and Communications in Medicine (DICOM)
+   * Transport layer standards for consideration include:
+      * Simple Object Access Protocol (SOAP)
+      * Hypertext Transfer Protocol Secure (HTTPS)
+      * Secure File Transfer Protocol (SFTP)
+   * Security protocols that can be considered for integration include:
+      * Internet Protocol Security (IPsec) Virtual Private Network (VPN)
+      * Mutual Transport Layer Security (Mutual TLS)
+      * Open Authorization (OAuth)
+      * JavaScript Object Notation (JSON) Web Token (JWT)
+   * The InMP will speak to the topic of module integration in greater detail
+* Use of standardized data exchange frequencies (real-time, daily, weekly, monthly)
+   * The timing of each exchange needs to be mutually agreed-upon and documented, as well as response procedures when an exchange does not arrive at the set time
+      * The IDMP will provide more detail regarding parameters to be documented as part of the interface design process
+* Robust, comprehensive integration change coordination processes
+   * It will be critical for changes to be well-coordinated across the Medicaid Enterprise, including with the eligibility system
+      * Changes made in an “upstream” system and not communicated to, or understood by, downstream systems will adversely impact data integrity and even business function
+      * The ReMP will provide more information on this topic
 
 ## Modular Development Minimum Standards
 
